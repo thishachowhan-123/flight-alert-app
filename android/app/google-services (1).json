@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735138366042",
+    "project_id": "flight-alert-system-bfd9b",
+    "storage_bucket": "flight-alert-system-bfd9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735138366042:android:29522cb0cf6fbaf39e0e63",
+        "android_client_info": {
+          "package_name": "com.example.flight_alert_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1fPVjSmQvhCWncgsjur1cwR4bslCBLrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
